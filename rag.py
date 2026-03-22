@@ -4,8 +4,8 @@ from langchain_community.embeddings import HuggingFaceEmbeddings
 from langchain_ollama import OllamaLLM
 
 
-st.set_page_config(page_title="Student RAG Assistant", page_icon="📚", layout="centered")
-st.title("📚 Student RAG Assistant")
+st.set_page_config(page_title="Student RAG Assistant", layout="centered")
+st.title("Student RAG Assistant")
 
 
 @st.cache_resource
@@ -61,7 +61,7 @@ for msg in st.session_state.messages:
    with st.chat_message(msg["role"]):
        st.markdown(msg["content"])
        if "sources" in msg:
-           with st.expander("📄 Sources"):
+           with st.expander(" Sources"):
                for src in msg["sources"]:
                    st.markdown(f"- **{src.get('source', 'Unknown')}**" +
                                (f" (page {src['page']})" if "page" in src else ""))
