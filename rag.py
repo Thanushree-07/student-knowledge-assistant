@@ -4,8 +4,8 @@ from langchain_community.embeddings import HuggingFaceEmbeddings
 from langchain_ollama import OllamaLLM
 
 
-st.set_page_config(page_title="Student RAG Assistant", page_icon="📚", layout="centered")
-st.title("📚 Student RAG Assistant")
+st.set_page_config(page_title="Student RAG Assistant", layout="centered")
+st.title("Student RAG Assistant")
 
 
 @st.cache_resource
